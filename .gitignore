@@ -2,3 +2,8 @@ node_modules/
 *.js
 *.d.ts
 cdk.out/
+cdk.context.json
+.env
+.env.*
+*.pem
+*.key
